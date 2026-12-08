@@ -1,0 +1,19 @@
+{
+  "name": "stock-lookup",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "dev:api": "node server.mjs --api",
+    "dev:frontend": "node server.mjs --frontend",
+    "test": "node tests/api.test.mjs"
+  },
+  "dependencies": {
+    "dotenv": "18.0.10",
+    "longbridge": "5.6.1"
+  }
+}
